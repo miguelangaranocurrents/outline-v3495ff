@@ -82,8 +82,8 @@ function DocumentCard(props: Props) {
     [pin]
   );
 
-  // Keep the drag sensor from claiming the pointer, otherwise holding the
-  // button for longer than the activation delay starts a drag
+  // Keep the drag sensor from claiming the pointer, otherwise pressing the
+  // unpin button and moving slightly would start a drag of the card
   const handleActionsPointerDown = useCallback((ev: React.PointerEvent) => {
     ev.stopPropagation();
   }, []);
